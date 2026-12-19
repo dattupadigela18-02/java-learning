@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Java Mastery - Master Java programming from basics to advanced with interactive theory, assessments, and coding practice.">
+    <meta name="keywords" content="Java, learn Java, Java tutorial, Java programming, Java course">
+    <title>Java Mastery | Learn Java from Zero to Hero</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loader">
+            <div class="loader-icon">☕</div>
+            <div class="loader-text">Loading Java Mastery...</div>
+            <div class="loader-bar">
+                <div class="loader-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main App -->
+    <div id="app" class="app hidden">
+        <!-- Mobile Menu Toggle -->
+        <button id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <!-- Sidebar Navigation -->
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <span class="logo-icon">☕</span>
+                    <h1 class="logo-text">Java Mastery</h1>
+                </div>
+                <div class="xp-container">
+                    <div class="level-badge" id="level-badge">Lvl 1</div>
+                    <div class="xp-bar">
+                        <div class="xp-fill" id="xp-fill" style="width: 0%"></div>
+                    </div>
+                    <div class="xp-text" id="xp-text">0 / 100 XP</div>
+                </div>
+            </div>
+            <div class="sidebar-modules" id="sidebar-modules">
+                <!-- Module list rendered by JS -->
+            </div>
+            <div class="sidebar-footer">
+                <div class="streak-display">
+                    <span class="streak-fire">🔥</span>
+                    <span id="streak-count">0</span> day streak
+                </div>
+                <div class="sidebar-actions">
+                    <button class="btn btn-ghost btn-sm" id="reset-btn" title="Reset all progress">
+                        <span>↺</span> Reset
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Sidebar Overlay (mobile) -->
+        <div id="sidebar-overlay" class="sidebar-overlay hidden"></div>
+
+        <!-- Main Content Area -->
+        <main id="main-content" class="main-content">
+            <!-- Dynamic content rendered here by JS -->
+        </main>
+    </div>
+
+    <!-- Celebration Overlay -->
+    <div id="celebration" class="celebration-overlay hidden">
+        <div class="celebration-content" id="celebration-content"></div>
+    </div>
+
+    <!-- Confirmation Modal -->
+    <div id="confirm-modal" class="modal-overlay hidden">
+        <div class="modal-card">
+            <h3 id="modal-title">Confirm</h3>
+            <p id="modal-message">Are you sure?</p>
+            <div class="modal-actions">
+                <button class="btn btn-ghost" id="modal-cancel">Cancel</button>
+                <button class="btn btn-danger" id="modal-confirm">Confirm</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Data Files: Theory Modules 1-5 (individual) -->
+    <script src="js/data-theory-1-mod1.js"></script>
+    <script src="js/data-theory-1-mod2.js"></script>
+    <script src="js/data-theory-1-mod3.js"></script>
+    <script src="js/data-theory-1-mod4.js"></script>
+    <script src="js/data-theory-1-mod5.js"></script>
+    <!-- Data Files: Theory Modules 6-14 -->
+    <script src="js/data-theory-2.js"></script>
+    <script src="js/data-theory-3.js"></script>
+    <!-- Data Files: Quizzes & Practice -->
+    <script src="js/data-quizzes.js"></script>
+    <script src="js/data-practice.js"></script>
+    <!-- Application Logic -->
+    <script src="js/app.js"></script>
+</body>
+</html>
