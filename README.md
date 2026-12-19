@@ -1,120 +1,74 @@
-# Java Mastery – Interactive Java Learning Platform
+# ☕ Java Mastery
 
-An interactive and structured Java learning platform designed to help learners understand Java programming concepts, strengthen their coding skills, and prepare for technical interviews.
+### Learn Java from Zero to Hero — One Module at a Time
 
-Java Mastery brings together theoretical explanations, assessments, and hands-on coding exercises in one learning environment, making the journey from Java fundamentals to advanced concepts more organized and engaging.
+**Interactive Theory · Scored Assessments · Hands-on Coding Practice · XP · Levels · Daily Streaks**
 
-## 🚀 Project Overview
+---
 
-**Java Mastery** is a frontend-based educational web application developed to provide a structured learning experience for Java programming.
+## 📖 What You'll Find Inside
 
-The platform covers essential Java concepts, starting with the basics and progressing towards advanced topics such as collections, streams, multithreading, and design patterns.
-
-It combines learning materials with quizzes and practical coding exercises to encourage both conceptual understanding and problem-solving skills.
-
-## ✨ Key Features
-
-- **Structured Learning Modules:** Learn Java through 14 organized modules, progressing from beginner to advanced concepts.
-- **Concept-Based Learning:** Explore Java topics through structured theoretical content.
-- **Interactive Assessments:** Test your understanding through module-based assessments.
-- **Hands-On Coding Practice:** Practice Java programming through exercises with starter code and solutions.
-- **Difficulty Levels:** Exercises are organized according to their difficulty.
-- **Hints and Solutions:** Use hints to understand problems and solutions to learn different approaches.
-- **Expected Outputs:** Compare program results with expected outputs.
-- **Responsive User Interface:** Designed to provide a consistent experience across different screen sizes.
-- **Modern User Experience:** Includes a dark-themed interface, visual elements, animations, and organized navigation.
-
-## 📚 Learning Modules
-
-The platform currently includes the following 14 Java modules:
-
-| No. | Module | Topics Covered |
-|---|---|---|
-| 01 | Introduction to Java | Java basics, Hello World, program structure |
-| 02 | Variables & Data Types | Variables, primitive data types, type casting |
-| 03 | Operators | Arithmetic, relational, logical operators |
-| 04 | Control Flow | Conditions, loops, FizzBuzz, patterns |
-| 05 | Arrays & Strings | Array operations, string manipulation, palindrome |
-| 06 | Methods | Method creation, parameters, recursion |
-| 07 | Classes & Objects | Classes, objects, constructors, static members |
-| 08 | Encapsulation & Inheritance | Encapsulation, inheritance, constructor chaining |
-| 09 | Polymorphism & Abstraction | Interfaces, abstraction, polymorphism |
-| 10 | Exception Handling | Try-catch, multiple catch blocks, custom exceptions |
-| 11 | Collections | ArrayList, HashMap, sorting |
-| 12 | Streams & Lambdas | Lambda expressions, filtering, mapping, reducing |
-| 13 | Multithreading | Threads, synchronization, thread execution |
-| 14 | Advanced Java | Singleton pattern, enums, inner classes |
-
-## 🛠️ Technologies Used
-
-| Technology | Purpose |
+| | |
 |---|---|
-| HTML5 | Provides the structure and content of the application. |
-| CSS3 | Handles styling, layouts, responsive design, animations, and visual effects. |
-| JavaScript | Implements application logic, interactive elements, and dynamic learning content. |
-| Java | Used as the programming language taught through the platform's learning modules and exercises. |
+| 📖 **Theory** | Structured lessons to understand Java concepts step by step. |
+| 📝 **Assessment** | Module-based quizzes to test your understanding. |
+| 💻 **Practice** | Coding exercises with starter code, hints, solutions, and test cases. |
+| 🏆 **Progress** | A learning experience designed around progress and achievements. |
 
-## 💻 Practice System
+---
 
-The coding practice section provides programming exercises to help learners apply the concepts they study.
+## ✨ Overview
 
-Each exercise includes:
+**Java Mastery** is an interactive, browser-based Java learning platform designed to make learning Java more structured, practical, and engaging.
 
-- Exercise title and difficulty level.
-- Problem description.
-- Starter code.
-- Reference solution.
-- Expected output.
-- Helpful hints.
-- Test cases.
+The application covers Java programming from fundamental concepts to advanced topics through 14 carefully organized learning modules.
 
-### Sample Practice Topics
+Instead of simply reading theory, learners can follow a structured learning journey that combines conceptual explanations, assessments, and hands-on programming exercises.
 
-- Fibonacci Series
-- Factorial Calculation
-- Odd or Even Checker
-- FizzBuzz
-- Array Reversal
-- Palindrome Checking
-- Student Class Implementation
-- Bank Account Management
-- HashMap Word Frequency
-- Stream Operations
-- Thread Creation
-- Singleton Design Pattern
-
-## 📂 Project Structure
-
-The project is organized into separate files for application structure, styling, and learning content.
+Each module follows a learning sequence:
 
 ```text
-Java-Mastery/
-│
-├── index.html
-│
-├── styles.css
-│
-├── data-practice.js
-│
-├── JavaScript Files
-│   └── Application logic and interactions
-│
-└── README.md
+    📖 Theory
+        |
+        ▼
+    📝 Assessment
+        |
+        ▼
+    💻 Coding Practice
+        |
+        ▼
+    🏆 Learning Progress
 ```
 
-*Note: Update the structure above if your final repository contains additional files or folders.*
+The goal is to help learners build strong Java fundamentals, improve programming logic, and develop confidence in solving coding problems.
 
-## ⚙️ Getting Started
+## 🚀 Features
 
-Follow these steps to run the project locally.
+| Feature | Description |
+|---|---|
+| 🎯 **14 Learning Modules** | Covers Java fundamentals, OOP, collections, streams, multithreading, and advanced concepts. |
+| 📖 **Structured Theory** | Organized explanations to make Java concepts easier to understand. |
+| 📝 **Interactive Assessments** | Test knowledge through module-based questions. |
+| 💻 **Hands-on Practice** | Solve Java coding exercises with starter code and reference solutions. |
+| 🧩 **Progressive Hints** | Get guidance while solving programming problems. |
+| 🧪 **Test Cases** | Practice exercises include test cases to support problem verification. |
+| 📊 **Difficulty Levels** | Coding exercises are organized by difficulty. |
+| 🎨 **Modern Interface** | Dark-themed design with gradients, animations, and organized navigation. |
+| 📱 **Responsive Design** | Layout designed to adapt to different screen sizes. |
+
+## 🖥️ Getting Started
+
+Java Mastery is designed to run directly in a modern web browser.
+
+No backend server or complex build setup is required for the basic frontend application.
 
 ### Prerequisites
 
-- A modern web browser (Google Chrome, Microsoft Edge, Firefox, etc.).
-- Visual Studio Code or any code editor.
-- Basic knowledge of HTML, CSS, and JavaScript is helpful.
+- Google Chrome, Microsoft Edge, Firefox, or another modern browser.
+- Visual Studio Code or any preferred code editor.
+- Python or Node.js (optional, for running a local development server).
 
-### Installation
+### Run Locally
 
 **1. Clone the repository**
 
@@ -122,59 +76,194 @@ Follow these steps to run the project locally.
 git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
-**2. Navigate to the project directory**
+**2. Navigate to the project folder**
 
 ```bash
-cd Java-Mastery
+cd java-mastery
 ```
 
 **3. Open the project**
 
-Open the project folder in Visual Studio Code.
+Open the folder in Visual Studio Code.
 
-**4. Run the application**
+**4. Launch the application**
 
-Open `index.html` in your browser or use the Live Server extension in Visual Studio Code.
+Open `index.html` in your browser.
 
-The Java Mastery application will be available in your browser.
+Alternatively, use Python to start a local server:
+
+```bash
+python -m http.server 8000
+```
+
+Then visit:
+
+```text
+http://localhost:8000
+```
+
+Start exploring Java from Module 1! ☕
+
+## 🗂️ Project Structure
+
+```text
+📦 java-mastery
+│
+├── 📄 index.html
+│
+├── 🎨 CSS/
+│   └── styles.css
+│
+├── ⚙️ JS/
+│   ├── app.js
+│   │
+│   ├── data-theory-1-mod1.js
+│   ├── data-theory-1-mod2.js
+│   ├── data-theory-1-mod3.js
+│   ├── data-theory-1-mod4.js
+│   ├── data-theory-1-mod5.js
+│   ├── data-theory-2.js
+│   ├── data-theory-3.js
+│   │
+│   ├── data-quizzes.js
+│   └── data-practice.js
+│
+└── 📄 README.md
+```
+
+*The structure above represents the intended organization. Adjust folder and file names to match the actual repository.*
+
+## 📚 Curriculum
+
+The platform contains 14 modules covering essential Java programming concepts.
+
+| # | Module | Key Topics |
+|---|---|---|
+| 01 | ☕ Introduction to Java | Java fundamentals, program structure, Hello World |
+| 02 | 📦 Variables & Data Types | Variables, primitive types, type casting |
+| 03 | ➕ Operators | Arithmetic, logical, relational operators |
+| 04 | 🔀 Control Flow | Conditional statements, loops, FizzBuzz |
+| 05 | 📝 Arrays & Strings | Array operations, string manipulation, palindrome |
+| 06 | ⚙️ Methods | Method creation, factorial, Fibonacci, recursion |
+| 07 | 🏗️ Classes & Objects | Classes, objects, constructors, static members |
+| 08 | 🧬 Encapsulation & Inheritance | Encapsulation, inheritance, constructor chaining |
+| 09 | 🎭 Polymorphism & Abstraction | Interfaces, abstract classes, polymorphism |
+| 10 | 🛡️ Exception Handling | Try-catch, custom exceptions, multiple catch blocks |
+| 11 | 📚 Collections | ArrayList, HashMap, sorting objects |
+| 12 | 🌊 Streams & Lambdas | Stream filtering, mapping, lambda expressions, reduce |
+| 13 | 🧵 Multithreading | Thread creation, synchronization, thread execution |
+| 14 | 🚀 Advanced Java | Singleton pattern, enums, inner classes |
+
+## 💻 Coding Practice
+
+The practice section focuses on applying Java concepts through programming exercises.
+
+Every exercise is organized with the following information:
+
+| Component | Purpose |
+|---|---|
+| **Title** | Identifies the coding problem. |
+| **Difficulty** | Indicates the exercise difficulty. |
+| **Description** | Explains the programming problem. |
+| **Starter Code** | Provides a starting point for implementation. |
+| **Hints** | Offers guidance for solving the problem. |
+| **Solution** | Provides a reference implementation. |
+| **Expected Output** | Shows the expected program output. |
+| **Test Cases** | Provides cases for checking solutions. |
+
+### Sample Coding Exercises
+
+- Hello World
+- Variable Declaration
+- Type Casting
+- Odd or Even Checker
+- FizzBuzz
+- Number Pyramid
+- Array Reversal
+- Palindrome Checker
+- Factorial Method
+- Fibonacci Sequence
+- Student Class
+- Bank Account
+- Safe Division
+- ArrayList Operations
+- HashMap Word Frequency
+- Stream Filter and Map
+- Synchronized Counter
+- Singleton Pattern
+
+## ⚙️ Application Architecture
+
+Java Mastery follows a frontend-based architecture using HTML, CSS, and JavaScript.
+
+| Layer | Responsibility |
+|---|---|
+| **HTML5** | Defines the application structure and content sections. |
+| **CSS3** | Controls the visual design, layouts, animations, and responsiveness. |
+| **JavaScript** | Handles application logic, interactions, and dynamic content. |
+| **Learning Data** | Stores theory, quiz questions, and coding exercises in JavaScript data files. |
+
+### Learning Content Organization
+
+The application separates learning content into dedicated JavaScript data files.
+
+- **Theory Data:** Contains explanations and learning materials for Java modules.
+- **Quiz Data:** Contains assessment questions and answer information.
+- **Practice Data:** Contains programming exercises, starter code, solutions, hints, and test cases.
+
+This organization helps keep learning content separate from the application's main interface logic.
+
+## 🧰 Tech Stack
+
+| Technology | Usage |
+|---|---|
+| **HTML5** | Application structure |
+| **CSS3** | Styling, animations, and responsive layouts |
+| **JavaScript (ES6+)** | Application functionality and dynamic interactions |
+| **Java** | Programming language covered by the learning curriculum |
+| **Git & GitHub** | Version control and project hosting |
+| **VS Code** | Development environment |
 
 ## 🎯 Project Objectives
 
-- Build a structured platform for learning Java programming.
-- Make complex programming concepts easier to understand.
-- Encourage hands-on coding and problem-solving.
-- Help learners strengthen their Java fundamentals.
-- Support preparation for Java technical interviews.
-- Provide an organized and engaging learning experience.
+- Create a structured platform for learning Java programming.
+- Make Java concepts easier to understand through organized lessons.
+- Improve programming logic through practical exercises.
+- Strengthen understanding of object-oriented programming.
+- Provide coding practice for technical interview preparation.
+- Combine theory, assessments, and practical learning in one application.
 
 ## 🔮 Future Enhancements
 
-The following features can be considered for future development:
+The following improvements can be considered for future versions:
 
 - Online Java code compiler and execution environment.
-- User registration and authentication.
-- Individual learning progress tracking.
-- Additional coding challenges and interview questions.
-- Leaderboards and achievement-based rewards.
-- Database integration for storing user progress.
+- User authentication and personalized accounts.
+- Database integration for storing learning progress.
+- Additional Java coding challenges.
+- More interview-oriented programming exercises.
+- Leaderboards and achievement tracking.
 - Personalized learning recommendations.
 
-## 👨‍💻 Author
+## 🌐 Browser Compatibility
 
-**Dattu Padigela**
+Designed for modern web browsers:
 
-Electronics and Communication Engineering Undergraduate
+- Google Chrome
+- Microsoft Edge
+- Mozilla Firefox
+- Safari
 
-Interested in Software Development, Java Programming, and Full-Stack Application Development.
+JavaScript must be enabled to use the application.
 
 ## 📄 License
 
-This project is intended for educational and learning purposes.
+No license has been specified yet.
 
-A formal open-source license can be added to the repository if the project is intended for public reuse.
+A suitable open-source license can be added if the project is intended for public distribution and reuse.
 
 ---
 
-⭐ **If you find Java Mastery useful, consider giving this repository a star!**
+### ☕ Happy Learning & Happy Coding!
 
-Happy Learning & Happy Coding! 🚀
+**Master Java one concept, one assessment, and one coding problem at a time.** 🚀
